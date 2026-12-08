@@ -2,7 +2,7 @@
 
 Det här repositoryt är startpunkten för ett eget system för kundbetalning och tvättstart på tre automatiska biltvättar.
 
-**Målet:** på sikt ersätta Logos betalningslösning med ett eget kundgränssnitt och en egen backend, samtidigt som certifierad betalningsutrustning och ISTOBAL:s godkända gränssnitt används.
+**Målet:** på sikt ersätta befintlig betalningslösning med ett eget kundgränssnitt och en egen backend, samtidigt som certifierad betalningsutrustning och godkända gränssnitt används.
 
 > **Viktigt:** Detta är ett projektunderlag, inte en färdig eller driftsgodkänd betalningslösning. Ingen riktig betalning eller tvättstart får aktiveras innan leverantörernas dokumentation, avtal, testmiljöer, säkerhetskrav och installation har verifierats.
 
